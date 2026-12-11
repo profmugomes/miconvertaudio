@@ -76,7 +76,7 @@ You may not:
 - ✖ Modify the software.
 - ✖ Redistribute the software.
 
-See the full license terms at LICENSE.md ().
+See the full license terms at LICENSE.md (https://github.com/profmugomes/miconvertaudio/blob/main/LICENSE.md).
 
 This summary is provided for convenience only.
 	`)
